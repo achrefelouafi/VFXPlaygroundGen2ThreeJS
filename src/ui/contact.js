@@ -18,7 +18,7 @@
 const SITE_URL = 'https://chirostudio.xyz';
 const X_URL = 'https://x.com/chirovisuals';
 /** Where this project's source lives. */
-const REPO_URL = 'https://github.com/achrefelouafi/VFXShotsThreeJS';
+const REPO_URL = 'https://github.com/achrefelouafi/VFXPlaygroundGen2ThreeJS';
 
 /** GitHub's mark (Octicons mark-github, 24 box). */
 const ICON_GITHUB = `
